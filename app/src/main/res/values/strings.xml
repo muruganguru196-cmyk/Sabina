@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Sabina</string>
+    <string name="brand_tagline">Curated Ethnic &amp; Reseller Fashion</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_categories">Categories</string>
+    <string name="nav_resell">Resell</string>
+    <string name="nav_orders">Orders</string>
+    <string name="nav_bag">Bag</string>
+    <string name="search_hint">Search sarees, kurtis, jewellery...</string>
+    <string name="cd_monogram">Sabina double-S gold monogram</string>
+    <string name="cd_wishlist">Wishlist</string>
+    <string name="cd_cart">Shopping bag</string>
+    <string name="cd_search">Search catalog</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_share">Share product quote</string>
+    <string name="cd_remove">Remove item</string>
+    <string name="cd_decrease_qty">Decrease quantity</string>
+    <string name="cd_increase_qty">Increase quantity</string>
+    <string name="cd_clear_search">Clear search query</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "Sabina",
+  "description": "Indian online shopping and social reselling app featuring dusty purple, charcoal, and antique gold aesthetics, ₹ pricing, categories, search, wishlist, cart, coupons, reseller margin calculator, checkout, and order tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
